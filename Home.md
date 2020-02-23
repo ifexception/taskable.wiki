@@ -1,0 +1,5 @@
+Welcome to the **Taskable** wiki!
+
+This wiki will help you get started with Taskable as well as provide any FAQs.
+
+Please use the table of contents to navigate the wiki.
